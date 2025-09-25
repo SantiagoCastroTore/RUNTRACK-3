@@ -1,22 +1,16 @@
-function fizzbuzz() {
-let numero = 153;
-for (let i = 1; i < numero; i++) {
- 
-            console.log(i);
-    if (i % 3) {
-
-     console.log("fizz");
-    }  
-    else if (i % 5) {
-
-     console.log("buzz");
-    }  
-     else {
-
-     console.log("Flizbuzz");
-    }  
-   
-}
+function esPrimo(n, limite) {
+  if (n <= 1) {
+    return false;
+  }
+  for (let i = 2; i <= limite; i++) {
+    if (n % i === 0 && n !== i) {
+      return false;
+    }
+  }
+  return true;
 }
 
-console.log(fizzbuzz());
+// Ejemplos
+console.log(esPrimo(7, Math.sqrt(7)));   // true
+console.log(esPrimo(9, Math.sqrt(9)));   // false
+console.log(esPrimo(13, Math.sqrt(13))); // true
