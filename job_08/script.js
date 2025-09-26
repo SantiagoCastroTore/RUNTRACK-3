@@ -1,4 +1,4 @@
-function esPrimo(n, limite) {
+function sommenombrespremiert (n, limite) {
   if (n <= 1) {
     return false;
   }
@@ -10,7 +10,7 @@ function esPrimo(n, limite) {
   return true;
 }
 
-// Ejemplos
+
 console.log(esPrimo(7, Math.sqrt(7)));   // true
 console.log(esPrimo(9, Math.sqrt(9)));   // false
 console.log(esPrimo(13, Math.sqrt(13))); // true
