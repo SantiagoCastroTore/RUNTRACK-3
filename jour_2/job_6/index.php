@@ -1,11 +1,15 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="es">
 <head>
-    <title>Document</title>
+    <meta charset="UTF-8">
+    <title>Fondo Azul con Flechas</title>
+    <!-- Vinculamos el CSS externo -->
+    <link rel="stylesheet" href="styles.css">
 </head>
-<script src="script.js"></script>
-<body id="coloreRed"     height =4092px;>
+<body>
+    <h1>Presiona una flecha ↑ ↓ ← →</h1>
 
-
+    <!-- Vinculamos el JS externo -->
+    <script src="script.js"></script>
 </body>
 </html>

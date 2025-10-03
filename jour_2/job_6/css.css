@@ -1,7 +1,15 @@
+/* Estilos del body */
 body {
-    height: 4092px;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+    transition: background-color 0.3s; /* para que el cambio de color sea suave */
 }
-.h-max{
-        height: 4092px;
 
+/* Color de fondo inicial */
+body.default {
+    background-color: white;
 }

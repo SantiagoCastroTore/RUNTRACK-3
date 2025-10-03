@@ -1,13 +1,13 @@
-let newElement = null; // Variable para guardar el elemento
+let newElement = null; 
 
 function showside() {
   if (!newElement) {
-    // Si el elemento NO existe aún, lo creamos y agregamos
+    
     newElement = document.createElement("p");
     newElement.innerText = "“L'important n'est pas la chute, mais l'atterrissage.”";
     document.body.appendChild(newElement);
   } else {
-    // Si el elemento YA existe, lo eliminamos del DOM y limpiamos la variable
+    
     newElement.remove();
     newElement = null;
   }
