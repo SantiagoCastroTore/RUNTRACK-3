@@ -1,24 +1,31 @@
-// Función que maneja el teclado
-function handleKey(event) {
-    // Creamos un arreglo con las flechas que nos interesan
-    const flechas = ['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight'];
+const konamiCode = [
+  "ArrowUp",
+  "ArrowUp",
+  "ArrowDown",
+  "ArrowDown",
+  "ArrowLeft",
+  "ArrowRight",
+  "ArrowLeft",
+  "ArrowRight",
+  "b",
+  "a",
+]; // Arrow keys and B, A
+takenCode = [];
 
-    // Verificamos si la tecla presionada es una de las flechas, include para tomar todos los valores de la tabla. 
+document.addEventListener("keydown", function (e) {
+  takenCode.push(e.key);
 
-    if (flechas.includes(event.code)) {
-        // Si se presionó la tecla
-        if (event.type === 'keydown') {
-            console.log(`Presionaste: ${event.code}`);
-            document.body.style.backgroundColor = 'blue'; // cambia fondo a azul
-        } 
-        // Si se soltó la tecla
-        else if (event.type === 'keyup') {
-            console.log(`Soltaste: ${event.code}`);
-            document.body.style.backgroundColor = ''; // vuelve al color original
-        }
-    }
-}
+  let i = 0;
+    while (i < takenCode.length) {
+      if (takenCode[i] !== konamiCode[i]) {
+        takenCode = [];
+        return
+      }
+      i++;
+  };
+  console.log(takenCode )
+  if (konamiCode.length === takenCode.length) {
+    document.body.style.backgroundColor = "#0062ff"
+  }
 
-// Escuchar eventos de presionar y soltar teclas
-document.addEventListener('keydown', handleKey);
-document.addEventListener('keyup', handleKey);
+});
