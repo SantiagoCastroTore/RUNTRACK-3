@@ -1,7 +1,8 @@
 let newElement = null; 
 
 function showside() {
-  if (!newElement) {
+  if (!newEleme
+  nt) {
     
     newElement = document.createElement("p");
     newElement.innerText = "“L'important n'est pas la chute, mais l'atterrissage.”";
